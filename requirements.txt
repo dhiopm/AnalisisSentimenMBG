@@ -1,0 +1,9 @@
+torch==2.4.0
+transformers==4.41.2
+sentence-transformers==2.7.0
+keybert==0.8.3
+scikit-learn
+pandas
+numpy
+streamlit
+watchdogs
